@@ -27,5 +27,5 @@ jobs:
     with:
       release: ${{ inputs.release }}
       docker-config-file: ".qubership/docker-build-config.cfg"
-      helm-charts-config-file: ".qubership/helm-charts-release-config.yaml"
+      helm-charts-config-file: ".github/charts-values-update-config.yaml"
       max-parallel: 4
